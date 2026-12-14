@@ -1,0 +1,16 @@
+@font-face { font-family: "Vazirmatn"; src: url("../fonts/Vazirmatn.woff2") format("woff2"); font-weight: 100 900; }
+body { margin: 0; background: #f7f3ec; color: #2a2622; font: 16px/1.9 "Vazirmatn", Tahoma, sans-serif; }
+.inst { max-width: 760px; margin: 40px auto; padding: 0 20px; }
+h1 { font-size: 28px; } h2 { font-size: 20px; margin: 24px 0 8px; }
+.box { background: #fff; border: 1px solid rgba(42,38,34,.15); padding: 24px; margin-bottom: 16px; }
+.box.ok { border-color: #2f6a45; } .box.err { border-color: #a03b2b; color: #a03b2b; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 15px; font-weight: 500; }
+input { min-height: 44px; padding: 8px 12px; border: 1px solid rgba(42,38,34,.3); font: inherit; }
+.chk { flex-direction: row; align-items: center; gap: 8px; margin: 16px 0; }
+.btn { display: inline-block; background: #7a4a2c; color: #fff; border: 0; padding: 12px 32px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+.btn[disabled] { opacity: .5; }
+.checks { list-style: none; padding: 0; columns: 2; } .checks .y { color: #2f6a45; } .checks .n { color: #a03b2b; font-weight: 700; }
+code { background: #f1ebe2; padding: 2px 6px; font-size: 14px; word-break: break-all; }
+.hint { color: #635a51; font-size: 14px; }
